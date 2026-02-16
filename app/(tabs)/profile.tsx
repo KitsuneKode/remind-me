@@ -1,10 +1,14 @@
+import { RemindMeButton } from '@/components/remind-me-button'
+import { useUserStore } from '@/store/user-store'
 import { theme } from '@/theme'
-import { Text, View, StyleSheet } from 'react-native'
+import { View, StyleSheet } from 'react-native'
 
 export default function ProfileScreen() {
+  const toggleHasOnboarded = useUserStore((state) => state.toggleHadOnboarded)
+
   return (
     <View style={styles.container}>
-      <Text style={styles.text}>Profile</Text>
+      <RemindMeButton title="Back to onboarding" onPress={toggleHasOnboarded} />
     </View>
   )
 }
@@ -15,8 +19,5 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: theme.colorWhite,
-  },
-  text: {
-    fontSize: 24,
   },
 })
