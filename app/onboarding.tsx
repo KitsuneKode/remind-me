@@ -1,4 +1,4 @@
-import { StyleSheet, StatusBar, Text } from 'react-native'
+import { StyleSheet, StatusBar, Text, Platform } from 'react-native'
 import { theme } from '@/theme'
 import { useUserStore } from '@/store/user-store'
 import { useRouter } from 'expo-router'
@@ -48,8 +48,12 @@ const styles = StyleSheet.create({
     color: theme.colorWhite,
   },
   tagline: {
-    fontSize: 24,
+    fontSize: 32,
     textAlign: 'center',
     color: theme.colorWhite,
+    fontFamily: Platform.select({
+      android: 'Caveat_400Regular',
+      ios: 'Caveat-Regular',
+    }),
   },
 })

@@ -28,6 +28,15 @@
     "plugins": [
       "expo-router",
       [
+        "expo-font",
+        {
+          "fonts": [
+            "node_modules/@expo-google-fonts/caveat/400Regular/Caveat_400Regular.ttf",
+            "node_modules/@expo-google-fonts/rubik/400Regular/Rubik_400Regular.ttf"
+          ]
+        }
+      ],
+      [
         "expo-quick-actions",
         {
           "androidIcons": {
@@ -49,7 +58,8 @@
           },
           "imageWidth": 150
         }
-      ]
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,
